@@ -1,0 +1,13 @@
+<div class="home-container">
+  <button (click)="mostrarBanner()">
+    {{ showBanner ? 'Ocultar Banner' : 'Mostrar Banner' }}
+  </button>
+
+  <div *ngIf="showBanner" class="banner">
+    <h2>Promoção da Semana!</h2>
+    <p>Descontos incríveis em produtos sustentáveis</p>
+  </div>
+
+  <h3>Bem-vindo à nossa loja!</h3>
+  <p>Confira nossos produtos e apoie o consumo consciente.</p>
+</div>
